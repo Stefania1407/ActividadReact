@@ -1,0 +1,78 @@
+/* src/App.css */
+body {
+  font-family: 'Arial', sans-serif;
+  background-color: #f9f7f7; /* Fondo suave y claro */
+  color: #333; /* Color del texto más oscuro para mejor legibilidad */
+  margin: 0;
+  padding: 0;
+  line-height: 1.8; /* Aumentamos el espacio entre líneas para mejor lectura */
+}
+
+h1, h2, h3 {
+  color: #d1a1d1; /* Tono pastel suave para los encabezados */
+  text-align: center;
+  font-size: 36px; /* Tamaño más grande para los encabezados */
+  margin-bottom: 20px; /* Más espacio debajo de los encabezados */
+}
+
+header {
+  background-color: #a7c4bc; /* Fondo pastel verde suave */
+  padding: 30px;
+  text-align: center;
+  border-radius: 10px; /* Bordes redondeados */
+}
+
+button {
+  background-color: #d1a1d1; /* Botones con color pastel */
+  border: none;
+  padding: 15px 30px; /* Botones más grandes */
+  color: #fff;
+  cursor: pointer;
+  margin: 15px 20px; /* Espacio entre los botones */
+  border-radius: 8px;
+  font-size: 18px; /* Aumentamos el tamaño de la fuente de los botones */
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #8a6587; /* Color de botón más oscuro al pasar el cursor */
+}
+
+footer {
+  background-color: #a7c4bc;
+  padding: 25px;
+  text-align: center;
+  margin-top: 30px;
+  border-radius: 10px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  margin-top: 30px;
+  gap: 20px; /* Espaciado entre los botones */
+}
+
+nav button {
+  padding: 15px 25px;
+  font-size: 18px; /* Aumentar el tamaño de la fuente en los botones de navegación */
+}
+
+main {
+  padding: 40px;
+  text-align: center;
+  margin-top: 40px;
+}
+
+ul {
+  list-style-type: none;
+  padding-left: 0;
+  text-align: left;
+  margin: 20px auto;
+  max-width: 600px;
+}
+
+ul li {
+  font-size: 20px;
+  margin: 15px 0; /* Más espacio entre los elementos de la lista */
+}

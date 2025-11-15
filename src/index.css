@@ -1,0 +1,64 @@
+/* src/index.css */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #f9f7f7; /* Fondo suave para toda la página */
+  font-family: 'Arial', sans-serif;
+}
+
+h1, h2 {
+  color: #d1a1d1; /* Colores de encabezados en tono pastel */
+  font-weight: bold;
+  margin-bottom: 20px; /* Espacio debajo de los encabezados */
+}
+
+button {
+  padding: 12px 25px;
+  background-color: #d1a1d1; /* Fondo pastel */
+  border: none;
+  border-radius: 8px;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #8a6587; /* Fondo de botón más oscuro cuando se pasa el mouse */
+}
+
+footer {
+  background-color: #a7c4bc;
+  color: white;
+  padding: 20px;
+  text-align: center;
+  margin-top: 40px;
+  border-radius: 8px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+}
+
+nav button {
+  margin: 0 15px;
+}
+
+main {
+  padding: 20px;
+  text-align: center;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+ul li {
+  margin-bottom: 10px;
+  font-size: 18px;
+}
